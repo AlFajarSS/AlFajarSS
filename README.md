@@ -139,10 +139,6 @@ Saya sedang membangun **web game ringan** dan **utility tools berbasis web**, se
   <img height="170" src="profile/top-langs.svg" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=AlFajarSS&theme=tokyonight" alt="Streak" />
-</p>
-
 ---
 
 <!-- ## Support Me 💰 -->
