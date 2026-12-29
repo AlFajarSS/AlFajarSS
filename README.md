@@ -174,8 +174,6 @@
   <img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&ring=E94560&fire=E94560&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 </div>
   <br/><br/>
-
-  <img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&ring=E94560&fire=E94560&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 </div>
 
 ---
