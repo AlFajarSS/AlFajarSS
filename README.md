@@ -1,10 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=AlFajarSS&fontSize=60&fontColor=ffffff&desc=Web%20%E2%80%A2%20Indie%20Game%20%E2%80%A2%20Visual%20Design&descSize=18&descAlignY=65" width="100%" alt="AlFajarSS: Web, Indie Game, Visual Design" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e11d48,50:7c3aed,100:2563eb&height=200&section=header&animation=fadeIn&text=AlFajarSS&fontSize=60&fontColor=ffffff&desc=Web%20%E2%80%A2%20Indie%20Game%20%E2%80%A2%20Visual%20Design&descSize=18&descAlignY=65" width="100%" alt="AlFajarSS: Web, Indie Game, Visual Design" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=520&lines=Halo%2C+aku+Al+Fajar+%F0%9F%91%8B;Bikin+web+dan+game+indie;Desain+sebagai+AQSARA" alt="Halo, aku Al Fajar. Bikin web dan game indie. Desain sebagai AQSARA." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&center=true&vCenter=true&width=560&color=E11D48&lines=Halo%2C+aku+Al+Fajar;Bikin+web+dan+game+indie;Desain+sebagai+AQSARA" alt="Halo, aku Al Fajar. Bikin web dan game indie. Desain sebagai AQSARA." />
+
+<br />
+
+<a href="https://stixy-parkour-2d.vercel.app"><img src="https://img.shields.io/badge/Main-Stixy_Parkour-e11d48?style=for-the-badge" alt="Main Stixy Parkour 2D" /></a>
+<a href="https://aqpress-compress.vercel.app/"><img src="https://img.shields.io/badge/Coba-AQPress-2563eb?style=for-the-badge" alt="Coba AQPress" /></a>
 
 </div>
+
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e11d48,100:2563eb&height=3" width="100%" alt="" />
 
 ## 👨‍💻 Tentang Aku
 
@@ -14,6 +22,9 @@ Aku **Al Fajar Siddiq Santoso**, mahasiswa S1 Teknik Informatika di **Universita
 - 🎨 Desain visual sebagai **AQSARA** (`@aqf.design`)
 - 📍 Medan, Indonesia
 
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e11d48,100:2563eb&height=3" width="100%" alt="" />
+
 ## 🚀 Proyek Pilihan
 
 | Proyek | Tentang | Link |
@@ -22,6 +33,9 @@ Aku **Al Fajar Siddiq Santoso**, mahasiswa S1 Teknik Informatika di **Universita
 | 🏃 **Stixy Parkour 2D** | Endless runner dengan 6 skill aktif dan kustomisasi karakter | [Main](https://stixy-parkour-2d.vercel.app) · [Kode](https://github.com/AlFajarSS/stixy-parkour-2d) |
 | 🗜️ **AQPress** | Kompres video, gambar, PDF, dan dokumen langsung di browser | [Coba](https://aqpress-compress.vercel.app/) · [Kode](https://github.com/AlFajarSS/aqpress-compress) |
 | 🔄 **AQvert** | File converter dengan React dan FastAPI | [Kode](https://github.com/AlFajarSS/aqvert-converter) |
+
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e11d48,100:2563eb&height=3" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -35,6 +49,9 @@ Aku **Al Fajar Siddiq Santoso**, mahasiswa S1 Teknik Informatika di **Universita
 
 </div>
 
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e11d48,100:2563eb&height=3" width="100%" alt="" />
+
 ## 🐍 Kontribusi
 
 <div align="center">
@@ -44,6 +61,6 @@ Aku **Al Fajar Siddiq Santoso**, mahasiswa S1 Teknik Informatika di **Universita
   <img src="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/snake.svg" width="100%" alt="Animasi ular memakan grafik kontribusi" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:e11d48&height=100&section=footer" width="100%" alt="" />
 
 </div>
