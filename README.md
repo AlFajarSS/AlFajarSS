@@ -16,6 +16,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&pause=100000&color=00F0FF&center=true&vCenter=true&width=600&lines=ABOUT+ME" alt="Featured Projects" />
 </p>
+---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile+Views&color=blueviolet&style=flat)
 <img align="right" width="320" src="assets/kucing.gif" alt="coder" />
@@ -103,7 +104,7 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
 
 ---
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&pause=100000&color=00F0FF&center=true&vCenter=true&width=600&lines=Languages+&+Tools" alt="Featured Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&pause=100000&color=00F0FF&center=true&vCenter=true&width=600&lines=Languages+"&"+Tools" alt="Featured Projects" />
 </p>
 
 <table align="center">
