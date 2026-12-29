@@ -1,82 +1,77 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=110&text=%3E_%20AlFajarSS&fontColor=00FF41&fontSize=48&animation=blinking" width="100%" alt="AlFajarSS" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:2D1B69,100:7C3AED&height=140&text=PLAYER%20ONE&fontSize=50&fontColor=FDE047&desc=Al%20Fajar%20Siddiq%20Santoso&descSize=18&descAlignY=76&fontAlignY=42" width="100%" alt="Player One" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=00FF41&background=000000&center=true&vCenter=true&width=700&height=45&lines=%24+whoami;%3E+Al+Fajar+Siddiq+Santoso;%24+cat+skills.txt;%3E+web+dev+%7C+game+dev+%7C+designer;%24+echo+%22Code+with+logic%2C+design+with+soul%22" alt="Terminal typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2500&pause=900&color=A855F7&center=true&vCenter=true&width=700&height=50&lines=PRESS+START+TO+CONTINUE;CLASS%3A+WEB+%26+GAME+DEV;SUB-CLASS%3A+DESIGNER;CODE+WITH+LOGIC" alt="Press Start" />
 
 </div>
 
-```text
-███████╗ █████╗      ██╗ █████╗ ██████╗ 
-██╔════╝██╔══██╗     ██║██╔══██╗██╔══██╗
-█████╗  ███████║     ██║███████║██████╔╝
-██╔══╝  ██╔══██║██   ██║██╔══██║██╔══██╗
-██║     ██║  ██║╚█████╔╝██║  ██║██║  ██║
-╚═╝     ╚═╝  ╚═╝ ╚════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
-[  OK  ] Loading profile... done
-```
+## 🧙 Character Card
 
-### `fajar@mikroskil:~$ neofetch`
+<table align="center">
+<tr><td><b>Name</b></td><td>Al Fajar Siddiq Santoso</td></tr>
+<tr><td><b>Class</b></td><td>Web &amp; Indie Game Developer</td></tr>
+<tr><td><b>Guild</b></td><td>Universitas Mikroskil (S1 Teknik Informatika)</td></tr>
+<tr><td><b>Base</b></td><td>Medan, Indonesia 🇮🇩</td></tr>
+<tr><td><b>Alias</b></td><td>@aqf.design (desain) • AQSARA (tulisan)</td></tr>
+<tr><td><b>Side Quest</b></td><td>⛰️ Mendaki gunung • 🎲 Prototipe game • ✍️ Menulis</td></tr>
+</table>
 
-```yaml
-user     : Al Fajar Siddiq Santoso
-role     : Mahasiswa S1 Teknik Informatika
-campus   : Universitas Mikroskil
-location : Medan, Indonesia
-alias    : { design: "@aqf.design", writing: "AQSARA" }
-learning : [ Distributed Systems, Podman, OpenShift, CNN ]
-hobbies  : [ Mountain Hiking, Game Prototyping, Creative Writing ]
-```
-
-### `fajar@mikroskil:~$ ls ./skills`
+## 🎒 Inventory
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
-![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00FF41)
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00FF41)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=00FF41)
-![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=00FF41)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
-![Podman](https://img.shields.io/badge/Podman-000000?style=for-the-badge&logo=podman&logoColor=00FF41)
-![OpenShift](https://img.shields.io/badge/OpenShift-000000?style=for-the-badge&logo=redhatopenshift&logoColor=00FF41)
+<img src="https://skillicons.dev/icons?i=html,css,js,react,python,fastapi,figma,git,github,vscode&perline=5&theme=dark" alt="Skills" />
 
 </div>
 
-### `fajar@mikroskil:~$ tree ./projects`
+## 🗺️ Quest Log
 
-```text
-projects/
-├── 🕹️  web-games/        # Game 2D / 2.5D offline (HTML5 Canvas)
-├── 🧰  web-utilities/    # Full-stack (React + FastAPI)
-├── 🎨  ui-ux-design/     # Desain orisinal (Figma, Canva)
-└── ✍️  aqsara-writing/   # Tulisan kreatif
-```
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>🕹️</h3>
+<b>Offline Web Games</b><br />
+<sub>Game 2D / 2.5D dengan HTML5 Canvas</sub><br /><br />
+<img src="https://img.shields.io/badge/MAIN_QUEST-7C3AED?style=for-the-badge" alt="Main quest" />
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🧰</h3>
+<b>Web Utilities</b><br />
+<sub>Full-stack dengan React + FastAPI</sub><br /><br />
+<img src="https://img.shields.io/badge/MAIN_QUEST-7C3AED?style=for-the-badge" alt="Main quest" />
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🎨</h3>
+<b>UI/UX &amp; Design</b><br />
+<sub>Desain orisinal, tanpa template</sub><br /><br />
+<img src="https://img.shields.io/badge/CRAFTING-F59E0B?style=for-the-badge" alt="Crafting" />
+</td>
+</tr>
+</table>
 
-> [`cd ./repositories`](https://github.com/AlFajarSS?tab=repositories)
+## 🔓 Skill Tree (Sedang Dibuka)
 
-### `fajar@mikroskil:~$ git log --stat`
+- 🔸 Distributed Systems
+- 🔸 Podman & OpenShift
+- 🔸 Machine Learning: CNN untuk klasifikasi gambar
+
+## 🏆 Scoreboard
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlFajarSS&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true" width="100%" alt="Activity graph" />
-<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=00FF41&hide_border=true" alt="Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlFajarSS&theme=radical" width="100%" alt="Profile details" />
+<img src="https://streak-stats.demolab.com?user=AlFajarSS&theme=radical&hide_border=true" alt="Streak" />
 </div>
 
-### `fajar@mikroskil:~$ ./connect.sh`
+## 💾 Save Point
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00FF41)](https://instagram.com/aqf.design)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge)](https://linkedin.com/in/USERNAME_KAMU)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:EMAIL_KAMU@example.com)
+[![Instagram](https://img.shields.io/badge/Instagram-7C3AED?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aqf.design)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge)](https://linkedin.com/in/USERNAME_KAMU)
+[![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL_KAMU@example.com)
+[![Repos](https://img.shields.io/badge/All_Repos-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlFajarSS?tab=repositories)
 
-![Visitors](https://komarev.com/ghpvc/?username=AlFajarSS&label=VISITORS&color=00AA2B&style=for-the-badge)
+<b>GAME SAVED ✔ — Terima kasih sudah mampir!</b>
 
 </div>
-
-```text
-fajar@mikroskil:~$ exit
-logout. Terima kasih sudah mampir! █
-```
