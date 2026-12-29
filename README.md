@@ -11,8 +11,6 @@
 
 ---
 
-## Halo 🙏 I'm AQIRA
-
 </div>
 
 ## 💫 About Me
