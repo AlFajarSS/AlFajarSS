@@ -8,12 +8,23 @@
 
 ## 👋 Halo!
 
-Saya **Al Fajar**, mahasiswa S1 Teknik Informatika di **Universitas Mikroskil**, Medan 🇮🇩. Saya senang membuat hal yang berfungsi dengan baik dan enak dilihat.
+```python
+class AlFajar:
+    nama   = "Al Fajar Siddiq Santoso"
+    kampus = "Universitas Mikroskil, S1 Teknik Informatika"
+    lokasi = "Medan, Indonesia"
+    fokus  = ["Web Development", "Indie Game", "Visual Design"]
+    desain = "@aqf.design"
+    pena   = "AQSARA"
+```
 
-- 🌐 Membangun aplikasi web
-- 🎮 Mengembangkan game indie
-- 🎨 Desain visual sebagai **@aqf.design**
-- ✍️ Menulis dengan nama **AQSARA**
+<div align="center">
+
+| 🌐 Web | 🎮 Game | 🎨 Desain |
+|:---:|:---:|:---:|
+| Membangun aplikasi web yang fungsional | Mengembangkan game indie | Desain visual sebagai **@aqf.design** |
+
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -42,6 +53,15 @@ Website konversi file open source dengan antarmuka yang simpel.
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlFajarSS&theme=tokyo-night&hide_border=true" width="100%" alt="Grafik aktivitas GitHub" />
 
+</div>
+
+## 🐍 Jejak Kontribusi
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/snake.svg" width="100%" alt="Animasi ular memakan grafik kontribusi" />
+</picture>
 </div>
 
 ## 🤝 Mari Terhubung
