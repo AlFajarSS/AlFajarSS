@@ -91,7 +91,7 @@ Aku **Al Fajar Siddiq Santoso**. Aku suka membuat hal yang bisa langsung dicoba 
  
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/snake.svg" width="100%" alt="Animasi ular memakan grafik kontribusi" />
+  <img src="snake.yml" width="100%" alt="Animasi ular memakan grafik kontribusi" />
 </picture>
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:e11d48&height=100&section=footer" width="100%" alt="" />
