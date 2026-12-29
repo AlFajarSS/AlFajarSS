@@ -70,43 +70,51 @@
 <!-- ============================================================ -->
 <div align="center">
   <h2>⚡ TECH ARSENAL</h2>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,dart,react,vite,fastapi,flutter,nodejs&theme=dark" alt="Core Stack" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,vercel,linux,ubuntu,bash&theme=dark" alt="Tools Stack" />
+
+  <!-- Baris 1: Languages, Frameworks & Runtime -->
+  <p>
+    <!-- HTML5 -->
+    <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" title="HTML5" />
+    <!-- CSS3 -->
+    <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" title="CSS3" />
+    <!-- JavaScript -->
+    <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript" />
+    <!-- Python -->
+    <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" title="Python" />
+    <!-- Dart -->
+    <img src="https://skillicons.dev/icons?i=dart&theme=dark" alt="Dart" title="Dart" />
+    <!-- React -->
+    <img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" title="React" />
+    <!-- Vite -->
+    <img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" title="Vite" />
+    <!-- FastAPI -->
+    <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" title="FastAPI" />
+    <!-- Flutter -->
+    <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" title="Flutter" />
+    <!-- Node.js -->
+    <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" title="Node.js" />
+  </p>
+
+  <!-- Baris 2: Design, Tools & Environment -->
+  <p>
+    <!-- Figma -->
+    <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" title="Figma" />
+    <!-- Git -->
+    <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" />
+    <!-- GitHub -->
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" />
+    <!-- VS Code -->
+    <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" title="VS Code" />
+    <!-- Vercel -->
+    <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" title="Vercel" />
+    <!-- Linux -->
+    <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux" />
+    <!-- Ubuntu -->
+    <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" alt="Ubuntu" title="Ubuntu" />
+    <!-- Bash / Terminal -->
+    <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" title="Bash / Terminal" />
+  </p>
 </div>
-
-<br/>
-
-<details>
-  <summary><b>📂 Klik untuk melihat rincian lengkap tools &amp; teknologi</b></summary>
-  <br/>
-  <table>
-    <tr>
-      <th align="left">Kategori</th>
-      <th align="left">Teknologi &amp; Tools</th>
-    </tr>
-    <tr>
-      <td><b>Languages</b></td>
-      <td><code>HTML5</code> <code>CSS3</code> <code>JavaScript (ES6+)</code> <code>Python</code> <code>Dart</code> <code>Bash</code></td>
-    </tr>
-    <tr>
-      <td><b>Frontend &amp; Game</b></td>
-      <td><code>React (Vite)</code> <code>HTML5 Canvas</code> <code>Web Audio API</code> <code>Three.js</code></td>
-    </tr>
-    <tr>
-      <td><b>Backend &amp; Mobile</b></td>
-      <td><code>FastAPI</code> <code>Node.js</code> <code>Flutter</code></td>
-    </tr>
-    <tr>
-      <td><b>Design &amp; Creative</b></td>
-      <td><code>Figma</code> <code>Canva</code> <code>Typography &amp; Motion Graphics</code></td>
-    </tr>
-    <tr>
-      <td><b>DevOps &amp; Env</b></td>
-      <td><code>Git</code> <code>GitHub</code> <code>Podman</code> <code>Vercel</code> <code>Linux / WSL2</code> <code>VS Code</code></td>
-    </tr>
-  </table>
-</details>
-
 ---
 
 <!-- ============================================================ -->
