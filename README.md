@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.gif" width="100%" alt="Animated eyes header" />
+<img src="header.svg" width="100%" alt="Al Fajar Siddiq Santoso: Web Developer, Indie Game Dev, Visual Designer" />
 
 <!-- Ganti LINK_..., lalu hapus baris pembuka dan penutup komentar ini
 <p>
@@ -12,22 +12,21 @@
 
 ## Tentang Saya
 
-Halo! Saya <b>Al Fajar Siddiq Santoso</b>, mahasiswa S1 Teknik Informatika di Universitas Mikroskil, Medan.<br/>
-Saya mengerjakan web, indie game, dan desain visual.
+<img src="about.svg" width="100%" alt="Mahasiswa S1 Teknik Informatika, Universitas Mikroskil. Web, indie game, dan desain visual. Medan, Indonesia. @aqf.design, AQSARA." />
 
 ## Tools
 
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,fastapi,flutter,figma,git,github,vscode,vercel,bash&perline=15" height="44" alt="React, Vite, Node.js, FastAPI, Flutter, Figma, Git, GitHub, VS Code, Vercel, Bash" />
+<img src="https://skillicons.dev/icons?i=react,vite,nodejs,fastapi,flutter,figma,git,github,vscode,vercel,bash&perline=15" height="48" alt="React, Vite, Node.js, FastAPI, Flutter, Figma, Git, GitHub, VS Code, Vercel, Bash" />
 
 ## Bahasa Pemrograman
 
-<img src="https://skillicons.dev/icons?i=html,css,js,py,dart&perline=15" height="44" alt="HTML, CSS, JavaScript, Python, Dart" />
+<img src="https://skillicons.dev/icons?i=html,css,js,py,dart&perline=15" height="48" alt="HTML, CSS, JavaScript, Python, Dart" />
 
 ## Statistik GitHub
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlFajarSS&theme=github_dark" width="100%" alt="Profile details" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlFajarSS&bg_color=090D16&color=E6EDF3&line=E94560&point=38BDF8&area=true&area_color=E94560&hide_border=true" width="100%" alt="Activity graph" />
 
-<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&ring=E94560&fire=E94560&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=C9D1D9" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&hide_border=true&ring=E94560&fire=E94560&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=C9D1D9" width="100%" alt="GitHub Streak" />
 
 <img src="wave.svg" width="100%" alt="Thanks for stopping by! Code with logic, design with soul." />
 
