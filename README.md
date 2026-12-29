@@ -39,6 +39,9 @@
 
 <div align="center">
 
+<p>
+  
+</p>
 
 ## 📚 Languages & Tools
 
@@ -53,6 +56,9 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 
+<p>
+  
+</p>
 
 ## 🐍 Contribution Snake
 
