@@ -171,9 +171,8 @@
 <div align="center">
   <h2>📊 GITHUB ANALYTICS</h2>
 
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=AlFajarSS&show_icons=true&bg_color=090D16&title_color=E94560&icon_color=38BDF8&text_color=C9D1D9&border_color=1F2937&include_all_commits=true&count_private=true" alt="AlFajarSS GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlFajarSS&layout=compact&langs_count=8&bg_color=090D16&title_color=E94560&text_color=C9D1D9&border_color=1F2937" alt="Top Languages" />
-
+  <img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&ring=E94560&fire=E94560&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+</div>
   <br/><br/>
 
   <img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&ring=E94560&fire=E94560&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
