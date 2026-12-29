@@ -1,24 +1,26 @@
-<!-- ============================================================ -->
-<!--                    CLEAN HEADER (100% STABLE)                -->
-<!-- ============================================================ -->
-<div align="center">
-  <img src="banner.svg" width="100%" alt="AlFajarSS GitHub Banner" />
-</div>
-
 <div align="center">
 
-# ⚡ Al Fajar Siddiq Santoso (`AlFajarSS`)
+<img src="banner.svg" width="100%" alt="AlFajarSS GitHub Banner" />
+
+# ⚡ Al Fajar Siddiq Santoso
 
 **Informatics Engineering Student • Web & Indie Game Dev • Visual Designer**
+
+<p>
+  <a href="#-featured-projects">Projects</a> &nbsp;|&nbsp;
+  <a href="#-tech-arsenal">Tech Stack</a> &nbsp;|&nbsp;
+  <a href="#-github-analytics">Analytics</a>
+</p>
+
+<a href="https://stixy-parkour-2d.vercel.app">
+  <img src="https://img.shields.io/badge/Play_Stixy_Parkour_2D-E94560?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Stixy Parkour 2D" />
+</a>
 
 </div>
 
 ---
 
-<!-- ============================================================ -->
-<!--                          IDENTITY                            -->
-<!-- ============================================================ -->
-<h3>🧑‍💻 <code>IDENTITY.TS</code></h3>
+## 🧑‍💻 About Me
 
 ```ts
 const developer = {
@@ -29,185 +31,87 @@ const developer = {
   campus: "Universitas Mikroskil",
   creative: {
     design: "@aqf.design",
-    writing: "AQSARA"
+    writing: "AQSARA",
   },
-  motto: "Code with logic, design with soul."
+  motto: "Code with logic, design with soul.",
 };
-
 ```
+
 ---
 
-<!-- ============================================================ -->
-<!--                         TECH ARSENAL                         -->
-<!-- ============================================================ -->
-<div align="center">
-  <h2>⚡ TECH ARSENAL</h2>
-
-  <h4>Languages, Frameworks &amp; Runtime</h4>
-  <table>
-    <tr>
-      <!-- HTML5 -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML5" />
-        <br/><sub><b>HTML5</b></sub>
-      </td>
-      <!-- CSS3 -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS3" />
-        <br/><sub><b>CSS3</b></sub>
-      </td>
-      <!-- JavaScript -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" />
-        <br/><sub><b>JavaScript</b></sub>
-      </td>
-      <!-- Python -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=python&theme=dark" width="44" height="44" alt="Python" />
-        <br/><sub><b>Python</b></sub>
-      </td>
-      <!-- Dart -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=dart&theme=dark" width="44" height="44" alt="Dart" />
-        <br/><sub><b>Dart</b></sub>
-      </td>
-    </tr>
-    <tr>
-      <!-- React -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" />
-        <br/><sub><b>React</b></sub>
-      </td>
-      <!-- Vite -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt="Vite" />
-        <br/><sub><b>Vite</b></sub>
-      </td>
-      <!-- FastAPI -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="44" height="44" alt="FastAPI" />
-        <br/><sub><b>FastAPI</b></sub>
-      </td>
-      <!-- Flutter -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="44" height="44" alt="Flutter" />
-        <br/><sub><b>Flutter</b></sub>
-      </td>
-      <!-- Node.js -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" />
-        <br/><sub><b>Node.js</b></sub>
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-
-  <h4>Design, Tools &amp; Environment</h4>
-  <table>
-    <tr>
-      <!-- Figma -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="44" height="44" alt="Figma" />
-        <br/><sub><b>Figma</b></sub>
-      </td>
-      <!-- Git -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" />
-        <br/><sub><b>Git</b></sub>
-      </td>
-      <!-- GitHub -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub" />
-        <br/><sub><b>GitHub</b></sub>
-      </td>
-      <!-- VS Code -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" height="44" alt="VS Code" />
-        <br/><sub><b>VS Code</b></sub>
-      </td>
-    </tr>
-    <tr>
-      <!-- Vercel -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="44" height="44" alt="Vercel" />
-        <br/><sub><b>Vercel</b></sub>
-      </td>
-      <!-- Bash / Terminal -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="44" height="44" alt="Bash" />
-        <br/><sub><b>Bash</b></sub>
-      </td>
-    </tr>
-  </table>
-</div>
----
-
-<!-- ============================================================ -->
-<!--                      FEATURED PROJECTS                       -->
-<!-- ============================================================ -->
-<div align="center">
-  <h2>🏆 FEATURED PROJECTS</h2>
-</div>
+## 🏆 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <div align="center">
-        <h3>✈️ SKY STRIKE: Wing Zero</h3>
-        <img src="https://img.shields.io/badge/v2%20RELEASED-3FB950?style=flat-square" alt="v2 Released" />
-        <img src="https://img.shields.io/badge/OFFLINE%202D-0F3460?style=flat-square" alt="Offline 2D" />
-      </div>
+      <h3 align="center">✈️ SKY STRIKE: Wing Zero</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/v2_Released-3FB950?style=flat-square" alt="v2 Released" />
+        <img src="https://img.shields.io/badge/Offline_2D-0F3460?style=flat-square" alt="Offline 2D" />
+      </p>
       <p align="center">Arcade <i>jet-shooter</i> 2D di browser dengan <b>100 level campaign</b>, 100 boss, 10 pesawat tempur, dan Endless mode.</p>
       <p align="center"><code>HTML5 Canvas</code> <code>CSS3</code> <code>Vanilla JS</code></p>
       <p align="center"><a href="https://github.com/AlFajarSS"><b>Explore Repo ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <div align="center">
-        <h3>🏃 Stixy Parkour 2D</h3>
-        <img src="https://img.shields.io/badge/LIVE-000000?style=flat-square&logo=vercel" alt="Live" />
-        <img src="https://img.shields.io/badge/ENDLESS%20RUNNER-E94560?style=flat-square" alt="Endless Runner" />
-      </div>
-      <p align="center">Game <i>endless runner</i> offline ringan dengan 6 skill aktif, 7 outfit, dan 14 tipe rintangan dinamis.</p>
+      <h3 align="center">🏃 Stixy Parkour 2D</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel" alt="Live" />
+        <img src="https://img.shields.io/badge/Endless_Runner-E94560?style=flat-square" alt="Endless Runner" />
+      </p>
+      <p align="center">Game <i>endless runner</i> offline ringan dengan <b>6 skill aktif</b>, 7 outfit, dan 14 tipe rintangan dinamis.</p>
       <p align="center"><code>HTML5 Canvas</code> <code>JavaScript</code> <code>Vercel</code></p>
       <p align="center"><a href="https://stixy-parkour-2d.vercel.app"><b>Play Live ↗</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <div align="center">
-        <h3>🔄 AQvert</h3>
-        <img src="https://img.shields.io/badge/OPEN%20SOURCE-38BDF8?style=flat-square" alt="Open Source" />
-        <img src="https://img.shields.io/badge/ACTIVE-0F3460?style=flat-square" alt="Active" />
-      </div>
-      <p align="center">Web app konverter &amp; kompresor file dengan pembersihan file sementara otomatis.</p>
+      <h3 align="center">🔄 AQvert</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Open_Source-38BDF8?style=flat-square" alt="Open Source" />
+        <img src="https://img.shields.io/badge/Active-0F3460?style=flat-square" alt="Active" />
+      </p>
+      <p align="center">Web app <b>konverter &amp; kompresor file</b> dengan pembersihan file sementara otomatis.</p>
       <p align="center"><code>React (Vite)</code> <code>Python (FastAPI)</code></p>
       <p align="center"><a href="https://github.com/AlFajarSS"><b>Explore Repo ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <div align="center">
-        <h3>🛗 Out Of Level</h3>
-        <img src="https://img.shields.io/badge/IN%20DEV-E94560?style=flat-square" alt="In Dev" />
-        <img src="https://img.shields.io/badge/HORROR%202D-090D16?style=flat-square" alt="Horror 2D" />
-      </div>
-      <p align="center">Game web horor 2D berlatar gedung 20 lantai—seleksi manusia vs anomali sebelum mengizinkan mereka masuk elevator.</p>
+      <h3 align="center">🛗 Out Of Level</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/In_Dev-E94560?style=flat-square" alt="In Dev" />
+        <img src="https://img.shields.io/badge/Horror_2D-090D16?style=flat-square" alt="Horror 2D" />
+      </p>
+      <p align="center">Game web horor 2D di gedung 20 lantai. <b>Seleksi manusia vs anomali</b> sebelum mengizinkan mereka masuk elevator.</p>
       <p align="center"><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code></p>
-      <p align="center"><a href="https://github.com/AlFajarSS"><b>Preview Soon ↗</b></a></p>
+      <p align="center"><i>Preview segera hadir</i></p>
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- ============================================================ -->
-<!--                      GITHUB ANALYTICS                        -->
-<!-- ============================================================ -->
-<div align="center">
-  <h2>📊 GITHUB ANALYTICS</h2>
+## ⚡ Tech Arsenal
 
-  <img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&stroke=30363D&ring=E94560&fire=E94560&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=C9D1D9" alt="GitHub Streak" />
+<div align="center">
+
+**Languages, Frameworks & Runtime**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,dart,react,vite,fastapi,flutter,nodejs&theme=dark&perline=5" alt="HTML5, CSS3, JavaScript, Python, Dart, React, Vite, FastAPI, Flutter, Node.js" />
+
+**Design, Tools & Environment**
+
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,vercel,bash&theme=dark" alt="Figma, Git, GitHub, VS Code, Vercel, Bash" />
+
 </div>
-  <br/><br/>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&stroke=30363D&ring=E94560&fire=E94560&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=C9D1D9" alt="GitHub Streak" />
+
 </div>
 
 ---
