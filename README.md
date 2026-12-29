@@ -38,6 +38,43 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
 
 </div> -->
 
+## 🚀 Featured Projects
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/project1.png" width="100%" alt="Screenshot proyek 1" />
+      <h3>Nama Proyek 1</h3>
+      <p>Deskripsi singkat tentang proyek ini.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <a href="https://LINK-DEMO-1">Live Demo</a> • <a href="https://github.com/AlFajarSS/NAMA-REPO-1">Source Code</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/project2.png" width="100%" alt="Screenshot proyek 2" />
+      <h3>Nama Proyek 2</h3>
+      <p>Deskripsi singkat tentang proyek ini.</p>
+      <p><code>TypeScript</code> <code>CSS</code></p>
+      <a href="https://LINK-DEMO-2">Live Demo</a> • <a href="https://github.com/AlFajarSS/NAMA-REPO-2">Source Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/project3.png" width="100%" alt="Screenshot proyek 3" />
+      <h3>Nama Proyek 3</h3>
+      <p>Deskripsi singkat tentang proyek ini.</p>
+      <p><code>JavaScript</code></p>
+      <a href="https://LINK-DEMO-3">Live Demo</a> • <a href="https://github.com/AlFajarSS/NAMA-REPO-3">Source Code</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/project4.png" width="100%" alt="Screenshot proyek 4" />
+      <h3>Nama Proyek 4</h3>
+      <p>Deskripsi singkat tentang proyek ini.</p>
+      <p><code>Python</code></p>
+      <a href="https://LINK-DEMO-4">Live Demo</a> • <a href="https://github.com/AlFajarSS/NAMA-REPO-4">Source Code</a>
+    </td>
+  </tr>
+</table>
+
 <div align="center">
 
 ---
@@ -68,6 +105,7 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
 </br>
 
 ---
+
 
 ## 🐍 Contribution Snake
 
