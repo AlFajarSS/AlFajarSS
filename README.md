@@ -98,7 +98,6 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
   </tr>
 </table>
 
-<div align="center">
 
 ---
 
