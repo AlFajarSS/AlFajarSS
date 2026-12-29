@@ -19,19 +19,13 @@
 
 <img align="right" width="320" src="assets/coder.svg" alt="coder" />
 
-🌟 Memulai perjalanan di dunia **Software Development**
+Halo, saya mahasiswa **Teknik Informatika** di **Universitas Mikroskil, Medan**.
 
-🌙 Suka membuat **Front-end** dan **Web Design**
+Saya senang membangun **web game ringan** dan **utility tools berbasis web**, serta merancang **antarmuka yang bersih** dan nyaman digunakan.
 
-🌱 Sedang belajar **TypeScript** dan **Python**
+Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.design](https://instagram.com/aqf.design)** dan menulis fiksi dengan nama pena **AQSARA**.
 
-🔭 Berpengalaman dengan **HTML, CSS, JavaScript, dan Java**
-
-💬 Tanya aku soal **Web Development**
-
-⚡ Tertarik pada **AI**, **Data Science**, dan **Automation**
-
-✨ Terus belajar, satu commit setiap hari
+*Merancang dengan rapi, membangun dengan rasa ingin tahu, bercerita dengan imajinasi.*
 
 <br clear="right" />
 
