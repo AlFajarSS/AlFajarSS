@@ -31,13 +31,12 @@
 ---
 
 <!-- ============================================================ -->
-<!--                     2-COLUMN BENTO INTRO                     -->
+<!--                          IDENTITY                            -->
 <!-- ============================================================ -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧑‍💻 <code>IDENTITY.TS</code></h3>
-      <pre><code class="language-ts">const developer = {
+<h3>🧑‍💻 <code>IDENTITY.TS</code></h3>
+
+```ts
+const developer = {
   name: "Al Fajar Siddiq Santoso",
   alias: "AlFajarSS",
   base: "Medan, Indonesia",
@@ -48,20 +47,7 @@
     writing: "AQSARA"
   },
   motto: "Code with logic, design with soul."
-};</code></pre>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚀 <code>WHAT I'M BUILDING</code></h3>
-      <ul>
-        <li>🕹️ <b>Offline-Ready Web Games:</b> Game 2D/2.5D ringan berbasis <code>HTML5 Canvas</code> &amp; <code>JavaScript</code> tanpa perlu install.</li>
-        <li>⚡ <b>AQvert:</b> Aplikasi web open-source konverter &amp; kompresor file dengan backend <code>Python FastAPI</code>.</li>
-        <li>🧠 <b>Thesis Research:</b> Klasifikasi penyakit daun tomat menggunakan <code>CNN</code> &amp; augmentasi citra.</li>
-        <li>🎨 <b>Custom UI/UX:</b> Eksplorasi desain <i>dark-mode</i> interaktif, non-template, di <code>Figma</code> &amp; <code>Canva</code>.</li>
-        <li>🐳 <b>Infra &amp; Systems:</b> Containerization dengan <code>Podman</code>, <code>OpenShift</code>, dan workflow <code>WSL2</code>.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+};
 
 ---
 
