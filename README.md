@@ -130,15 +130,18 @@ Saya sedang membangun **web game ringan** dan **utility tools berbasis web**, se
 
 ---
 
-## ⚡ Aktivitas Terbaru
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&pause=100000&color=00F0FF&center=true&vCenter=true&width=600&lines=GITHUB+STATS" alt="GitHub Stats" />
+</p>
 
-<!--START_SECTION:activity-->
-- **Commit** di `Ripta-Blok`: [v0.11.0](https://github.com/AlFajarSS/Ripta-Blok/commit/f69ad2bfd55e3d9e5054acbca2327b74fcdf4040) (2026-12-29)
-- **Commit** di `Ripta-Blok`: [v0.10.0 — Pengaturan dan kontrol](https://github.com/AlFajarSS/Ripta-Blok/commit/20364d4c023323e9f24e5ae211eb3db3b2414fd2) (2026-12-25)
-- **Commit** di `Ripta-Blok`: [update 0.9.1](https://github.com/AlFajarSS/Ripta-Blok/commit/9e584b48f2389f7b9ab1399251a9346037e12c80) (2026-12-25)
-- **Commit** di `Ripta-Blok`: [v0.9.0 — Toko lebih lengkap](https://github.com/AlFajarSS/Ripta-Blok/commit/d327522afa4facf5876a118e080ca4af2d8e048a) (2026-12-25)
-- **Commit** di `Ripta-Blok`: [docs: rapikan README, package.json, dan panduan Bermain Bersama (Wi-Fi](https://github.com/AlFajarSS/Ripta-Blok/commit/13a8ef1b273941d12af065d4696218a42f7baa61) (2026-12-24)
-<!--END_SECTION:activity-->
+<p align="center">
+  <img height="170" src="profile/stats.svg" alt="GitHub Stats" />
+  <img height="170" src="profile/top-langs.svg" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=AlFajarSS&theme=tokyonight" alt="Streak" />
+</p>
 ---
 <!-- ## Support Me 💰
 
