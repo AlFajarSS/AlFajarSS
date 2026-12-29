@@ -27,7 +27,7 @@
 - 💬 Tanya aku soal .NET, Full Stack Development, dan Python
 - ⚡ Tertarik pada AI, Machine Learning, Deep Learning, Data Science, dan Automation
 
-<div align="right">
+<!-- <div align="right">
 
 ### 🌟 Follow Me on:
 
@@ -35,7 +35,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:EMAIL_KAMU)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/LINKEDIN_KAMU)
 
-</div>
+</div> -->
 
 <div align="center">
 
