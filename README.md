@@ -25,8 +25,6 @@ Halo, saya mahasiswa **Teknik Informatika** di **Universitas Mikroskil, Medan**.
 
 Saya sedang membangun **web game ringan** dan **utility tools berbasis web**, serta merancang **antarmuka yang bersih** dan nyaman digunakan.
 
-Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.design](https://instagram.com/aqf.design)** dan menulis fiksi dengan nama pena **AQSARA**.
-
 *Merancang dengan rapi, membangun dengan rasa ingin tahu, bercerita dengan imajinasi.*
 
 <br clear="right" />
