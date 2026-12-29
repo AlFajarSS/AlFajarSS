@@ -133,16 +133,6 @@ const developer = {
         <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="44" height="44" alt="Vercel" />
         <br/><sub><b>Vercel</b></sub>
       </td>
-      <!-- Linux -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" />
-        <br/><sub><b>Linux</b></sub>
-      </td>
-      <!-- Ubuntu -->
-      <td align="center" width="84">
-        <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="44" height="44" alt="Ubuntu" />
-        <br/><sub><b>Ubuntu</b></sub>
-      </td>
       <!-- Bash / Terminal -->
       <td align="center" width="84">
         <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="44" height="44" alt="Bash" />
