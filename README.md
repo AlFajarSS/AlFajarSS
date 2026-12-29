@@ -13,10 +13,9 @@
 </div>
 
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&pause=100000&color=FF1744&center=true&vCenter=true&width=600&lines=ABOUT+ME" alt="Featured Projects" />
-</p>
+## ⚡ ABOUT ME
 
+---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile+Views&color=blueviolet&style=flat)
 <img align="right" width="250" height="250" src="assets/kucing.gif" alt="coder" />
