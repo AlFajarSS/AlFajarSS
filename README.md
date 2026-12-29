@@ -6,15 +6,20 @@
 
 <p><i>“Code with logic, design with soul.”</i></p>
 
-<a href="#-about-me">About</a> •
-<a href="#-tech-arsenal">Tech</a> •
-<a href="#-github-analytics">Analytics</a>
+<a href="#about">About</a> •
+<a href="#tech">Tech</a> •
+<a href="#analytics">Analytics</a>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+<a name="about"></a>
+<h2 align="center">🧑‍💻 About Me</h2>
+
+<table>
+<tr>
+<td width="60%" valign="top">
 
 ```ts
 const developer = {
@@ -30,40 +35,58 @@ const developer = {
 };
 ```
 
+</td>
+<td width="40%" valign="middle">
+
+### 🚀 What I Do
+
+🌐 **Web Development**<br/>
+Frontend & backend
+
+🎮 **Indie Game Dev**<br/>
+Turning ideas into games
+
+🎨 **Visual Design**<br/>
+@aqf.design
+
+✍️ **Writing**<br/>
+AQSARA
+
+</td>
+</tr>
+</table>
+
 ---
 
-## ⚡ Tech Arsenal
+<a name="tech"></a>
+<h2 align="center">⚡ Tech Arsenal</h2>
 
 <div align="center">
 <table>
 <tr>
-<td><b>🎨 Frontend</b></td>
-<td>
+<td width="50%" align="center" valign="top">
+<h3>🎨 Frontend</h3>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
 <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 </td>
-</tr>
-<tr>
-<td><b>⚙️ Backend</b></td>
-<td>
+<td width="50%" align="center" valign="top">
+<h3>⚙️ Backend</h3>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </td>
 </tr>
 <tr>
-<td><b>📱 Mobile</b></td>
-<td>
+<td width="50%" align="center" valign="top">
+<h3>📱 Mobile</h3>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
 </td>
-</tr>
-<tr>
-<td><b>🛠️ Design & Tools</b></td>
-<td>
+<td width="50%" align="center" valign="top">
+<h3>🛠️ Design & Tools</h3>
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
@@ -77,7 +100,8 @@ const developer = {
 
 ---
 
-## 📊 GitHub Analytics
+<a name="analytics"></a>
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
