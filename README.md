@@ -41,6 +41,7 @@
 <p>
    
 </p>
+---
 
 ## 📚 Languages & Tools
 
@@ -67,6 +68,7 @@
 <br>
 </br>
 
+---
 
 ## 🐍 Contribution Snake
 
