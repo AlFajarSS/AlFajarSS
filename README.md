@@ -45,15 +45,6 @@
 
 <img src="https://skillicons.dev/icons?i=bootstrap,html,css,vscode,github,git,notion,figma,pycharm,c,bash,arch,ubuntu,py,js,mysql,dotnet,cpp,cs,vim,java,debian,neovim,atom,powershell&perline=13" alt="skills" />
 
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake.svg" />
-</picture>
-
 ---
 
 ## 💻 Tech Stack
@@ -84,12 +75,13 @@
 
 ---
 
-## ✍️ Random Dev Quote
+## 🐍 Contribution Snake
 
-<img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight" alt="quote" />
-
----
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake.svg" />
+</picture>
 <!-- ## Support Me 💰
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/BMC_KAMU) -->
