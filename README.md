@@ -1,28 +1,24 @@
 <div align="center">
 
-# Al Fajar Siddiq Santoso
+<img src="./banner.svg" width="100%" alt="Al Fajar: Web, Indie Game, Visual Design, Medan" />
 
-**Web · Game · Design**
+## ⚔️ Skill
 
-Informatika, Universitas Mikroskil · Medan
+<img src="https://skillicons.dev/icons?i=html,css,js,python" alt="HTML, CSS, JavaScript, Python" />
 
-## 💻 Bahasa
+## 🛡️ Equipment
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=light" alt="HTML, CSS, JavaScript, Python" />
+<img src="https://skillicons.dev/icons?i=react,vite,fastapi" alt="React, Vite, FastAPI" />
 
-## 🧩 Framework
+## 🎒 Inventory
 
-<img src="https://skillicons.dev/icons?i=react,vite,fastapi&theme=light" alt="React, Vite, FastAPI" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma" />
 
-## 🛠️ Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" alt="Git, GitHub, VS Code, Figma" />
-
-## 🚀 Proyek
+## 🏆 Quest Selesai
 
 **[AQvert](https://github.com/AlFajarSS/aqvert-converter)** · File converter dengan React dan FastAPI
 
-## 🐍 Kontribusi
+## 🐍 Bonus Stage
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/snake-dark.svg" />
