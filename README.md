@@ -6,16 +6,6 @@
 
 **Informatics Engineering Student • Web & Indie Game Dev • Visual Designer**
 
-<p>
-  <a href="#-featured-projects">Projects</a> &nbsp;|&nbsp;
-  <a href="#-tech-arsenal">Tech Stack</a> &nbsp;|&nbsp;
-  <a href="#-github-analytics">Analytics</a>
-</p>
-
-<a href="https://stixy-parkour-2d.vercel.app">
-  <img src="https://img.shields.io/badge/Play_Stixy_Parkour_2D-E94560?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Stixy Parkour 2D" />
-</a>
-
 </div>
 
 ---
