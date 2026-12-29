@@ -224,4 +224,4 @@ const developer = {
 
 <div align="center">
   <sub>Thanks for stopping by • Let's build something cool! — <b>AlFajarSS</b></sub>
-</div> perbaiki 
+</div>
