@@ -13,7 +13,7 @@
 </div>
 
 
-## ⚡ ABOUT ME
+# ⚡ ABOUT ME
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile+Views&color=blueviolet&style=flat)
 <img align="right" width="250" height="250" src="assets/kucing.gif" alt="coder" />
