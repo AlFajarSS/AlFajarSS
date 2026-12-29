@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="AlFajarSS GitHub Banner" />
+<img src="banner.jpg" width="100%" alt="AlFajarSS GitHub Banner" />
 
 # ⚡ Al Fajar Siddiq Santoso
 
