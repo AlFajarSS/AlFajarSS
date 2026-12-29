@@ -2,8 +2,6 @@
 
 <img src="banner.jpg" width="100%" alt="AlFajarSS GitHub Banner" />
 
-# ⚡ Al Fajar Siddiq Santoso
-
 **Informatics Engineering Student • Web & Indie Game Dev • Visual Designer**
 
 </div>
