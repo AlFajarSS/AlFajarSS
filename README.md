@@ -49,10 +49,10 @@
 
 ## ⚡📊 GitHub Stats
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AlFajarSS&show_icons=true&theme=tokyonight&include_all_commits=true" alt="stats" />
+<img height="170" src="profile/stats.svg" alt="stats" />
 <img height="170" src="https://streak-stats.demolab.com?user=AlFajarSS&theme=tokyonight" alt="streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlFajarSS&layout=compact&theme=tokyonight" alt="top languages" />
+<img src="profile/top-langs.svg" alt="top languages" />
 
 ---
 
@@ -96,7 +96,7 @@
 
 ## ⭐ Top Contributed Repo
 
-<img src="https://github-contributor-stats.vercel.app/api?username=AlFajarSS&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="top contributed" />
+<img src="https://github-contribution-card.vercel.app/api?username=AlFajarSS&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="top contributed" />
 
 ## ✍️ Random Dev Quote
 
