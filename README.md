@@ -42,31 +42,54 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
 
 <table align="center">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>Ripta Blok</h3>
-      <p>Game puzzle menyusun blok bergaya Tetris dengan estetika pixel-art.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Node.js</code></p>
-      <a href="https://github.com/AlFajarSS/Ripta-Blok">Source Code</a>
+    <td width="50%" valign="top">
+      <h3 align="center">🧩 Ripta Blok</h3>
+      <p align="center">Game puzzle menyusun blok bergaya Tetris dengan estetika pixel-art.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+        <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/AlFajarSS/Ripta-Blok"><img src="https://img.shields.io/badge/Source_Code-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+      </p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <h3>Stixy Parkour 2D</h3>
-      <p>Game endless runner offline dengan 6 skill aktif dan kustomisasi karakter.</p>
-      <p><code>JavaScript</code></p>
-      <a href="https://stixy-parkour-2d.vercel.app">Live Demo</a> • <a href="https://github.com/AlFajarSS/stixy-parkour-2d">Source Code</a>
+    <td width="50%" valign="top">
+      <h3 align="center">🏃 Stixy Parkour 2D</h3>
+      <p align="center">Game endless runner offline dengan 6 skill aktif dan kustomisasi karakter.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      </p>
+      <p align="center">
+        <a href="https://stixy-parkour-2d.vercel.app"><img src="https://img.shields.io/badge/Main_Sekarang-ff2bd6?style=for-the-badge" alt="Main Sekarang" /></a>
+        <a href="https://github.com/AlFajarSS/stixy-parkour-2d"><img src="https://img.shields.io/badge/Source_Code-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+      </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>AQVert Converter</h3>
-      <p>Konverter file open-source dengan dark mode, dukungan ID/EN, dan pembersihan file otomatis.</p>
-      <p><code>React</code> <code>Python</code> <code>FastAPI</code></p>
-      <a href="https://github.com/AlFajarSS/aqvert-converter">Source Code</a>
+    <td width="50%" valign="top">
+      <h3 align="center">🔄 AQVert Converter</h3>
+      <p align="center">Konverter file open-source dengan dark mode, dukungan ID/EN, dan pembersihan otomatis.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/AlFajarSS/aqvert-converter"><img src="https://img.shields.io/badge/Source_Code-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+      </p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <h3>AQPress Compress</h3>
-      <p>Kompres video, audio, gambar, PDF, dan dokumen langsung di browser tanpa server.</p>
-      <p><code>JavaScript</code> <code>FFmpeg.wasm</code></p>
-      <a href="https://aqpress-compress.vercel.app/">Live Demo</a> • <a href="https://github.com/AlFajarSS/aqpress-compress">Source Code</a>
+    <td width="50%" valign="top">
+      <h3 align="center">🗜️ AQPress Compress</h3>
+      <p align="center">Kompres video, audio, gambar, PDF, dan dokumen langsung di browser tanpa server.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/FFmpeg.wasm-161b22?style=flat-square&logo=ffmpeg&logoColor=5CB85C" alt="FFmpeg.wasm" />
+      </p>
+      <p align="center">
+        <a href="https://aqpress-compress.vercel.app/"><img src="https://img.shields.io/badge/Coba_Sekarang-36BCF7?style=for-the-badge" alt="Coba Sekarang" /></a>
+        <a href="https://github.com/AlFajarSS/aqpress-compress"><img src="https://img.shields.io/badge/Source_Code-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+      </p>
     </td>
   </tr>
 </table>
