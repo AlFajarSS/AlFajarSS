@@ -10,10 +10,6 @@
 
 ## 🧑‍💻 About Me
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
-
 ```ts
 const developer = {
   name: "Al Fajar Siddiq Santoso",
@@ -28,6 +24,8 @@ const developer = {
   motto: "Code with logic, design with soul.",
 };
 ```
+
+---
 
 ## ⚡ Tech Arsenal
 
@@ -71,5 +69,9 @@ const developer = {
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by • Let's build something cool! — <b>AlFajarSS</b></sub>
+
+<img src="eyes-banner.gif" width="100%" alt="Animated eyes banner" />
+
+<sub>Thanks for stopping by • Let's build something cool! — <b>AlFajarSS</b></sub>
+
 </div>
