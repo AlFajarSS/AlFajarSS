@@ -10,6 +10,10 @@
 
 ## 🧑‍💻 About Me
 
+<table>
+  <tr>
+    <td width="60%" valign="top">
+
 ```ts
 const developer = {
   name: "Al Fajar Siddiq Santoso",
