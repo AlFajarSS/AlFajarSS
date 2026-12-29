@@ -2,23 +2,23 @@
 
 <img src="./banner.svg" width="100%" alt="Al Fajar: Web, Indie Game, Visual Design, Medan" />
 
-## ⚔️ Skill
+## ⚡ Bahasa
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python" alt="HTML, CSS, JavaScript, Python" />
 
-## 🛡️ Equipment
+## 🧬 Framework
 
 <img src="https://skillicons.dev/icons?i=react,vite,fastapi" alt="React, Vite, FastAPI" />
 
-## 🎒 Inventory
+## 🛰️ Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma" />
 
-## 🏆 Quest Selesai
+## 🚀 Proyek
 
 **[AQvert](https://github.com/AlFajarSS/aqvert-converter)** · File converter dengan React dan FastAPI
 
-## 🐍 Bonus Stage
+## 🐍 Kontribusi
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/snake-dark.svg" />
