@@ -37,19 +37,6 @@ const developer = {
 };
 ```
 
----
-
-## 🏆 Featured Projects
-
-<div align="center">
-<a href="https://github.com/AlFajarSS"><img src="assets/sky-strike.svg" width="400" alt="SKY STRIKE: Wing Zero: v2 Released · Offline 2D. Arcade jet-shooter 2D di browser, lengkap dengan Endless mode." /></a>
-<a href="https://stixy-parkour-2d.vercel.app"><img src="assets/stixy.svg" width="400" alt="Stixy Parkour 2D: Live · Endless Runner. Game endless runner offline yang ringan." /></a>
-<a href="https://github.com/AlFajarSS"><img src="assets/aqvert.svg" width="400" alt="AQvert: Active · Open Source. Web app konverter dan kompresor file. File sementara dibersihkan otomatis, jadi tidak menumpuk." /></a>
-<img src="assets/out-of-level.svg" width="400" alt="Out Of Level: In Dev · Horror 2D. Gedung 20 lantai. Seleksi manusia atau anomali sebelum mengizinkan mereka masuk elevator." />
-</div>
-
----
-
 ## ⚡ Tech Arsenal
 
 <div align="center">
