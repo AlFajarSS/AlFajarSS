@@ -14,8 +14,6 @@
 
 ## 💫 About Me
 
-![Profile Views](https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile+Views&color=blueviolet&style=flat)
-
 <!-- Opsional: simpan GIF di folder assets, lalu hapus tanda komentar di bawah
 <img align="right" width="300" src="assets/coding.gif" alt="coding" />
 -->
