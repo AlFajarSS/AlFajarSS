@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="eyes-banner.gif" width="100%" alt="Animated eyes banner" />
+<img src="banner.gif" width="100%" alt="Animated eyes banner" />
 
 # Al Fajar Siddiq Santoso
 
