@@ -7,13 +7,10 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=NAMA_KAMU&fontSize=48&fontColor=ffffff&desc=Code.%20Learn.%20Repeat.&descAlignY=62" alt="banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Righteous&size=32&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=NAMA_KAMU+here+%F0%9F%94%A5;Welcome+to+my+profile!" alt="typing" />
-
+<img width="100%" src="" alt="banner" />
 ---
 
-## Halo 🙏 I'm NAMA_KAMU
+## Halo 🙏 I'm AQIRA 
 
 </div>
 
@@ -91,7 +88,7 @@
 
 ## ⭐ Top Contributed Repo
 
-<img src="https://github-contributor-stats.vercel.app/api?username=USERNAME&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="top contributed" />
+<img src="https://github-contributor-stats.vercel.app/api?username=AlFajarSS&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="top contributed" />
 
 ## ✍️ Random Dev Quote
 
@@ -103,6 +100,6 @@
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/BMC_KAMU)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" alt="footer" />
+<img width="100%" src="" alt="footer" />
 
 </div>
