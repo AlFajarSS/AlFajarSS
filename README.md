@@ -38,12 +38,14 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
 
 </div> -->
 
-## 🚀 Featured Projects
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&pause=100000&color=00F0FF&center=true&vCenter=true&width=600&lines=FEATURED+PROJECTS" alt="Featured Projects" />
+</p>
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🧩 Ripta Blok</h3>
+      <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&pause=100000&color=FF2BD6&center=true&vCenter=true&width=350&height=40&lines=Ripta+Blok" alt="Ripta Blok" /></p>
       <p align="center">Game puzzle menyusun blok bergaya Tetris dengan estetika pixel-art.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
@@ -55,7 +57,7 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🏃 Stixy Parkour 2D</h3>
+      <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&pause=100000&color=39FF14&center=true&vCenter=true&width=350&height=40&lines=Stixy+Parkour+2D" alt="Stixy Parkour 2D" /></p>
       <p align="center">Game endless runner offline dengan 6 skill aktif dan kustomisasi karakter.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
@@ -68,7 +70,7 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🔄 AQVert Converter</h3>
+      <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&pause=100000&color=B14CFF&center=true&vCenter=true&width=350&height=40&lines=AQVert+Converter" alt="AQVert Converter" /></p>
       <p align="center">Konverter file open-source dengan dark mode, dukungan ID/EN, dan pembersihan otomatis.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
@@ -80,7 +82,7 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🗜️ AQPress Compress</h3>
+      <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&pause=100000&color=FFF000&center=true&vCenter=true&width=350&height=40&lines=AQPress+Compress" alt="AQPress Compress" /></p>
       <p align="center">Kompres video, audio, gambar, PDF, dan dokumen langsung di browser tanpa server.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
