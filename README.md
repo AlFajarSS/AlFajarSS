@@ -43,14 +43,12 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
 <table align="center">
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://opengraph.githubassets.com/1/AlFajarSS/Ripta-Blok" width="100%" alt="Ripta Blok" />
       <h3>Ripta Blok</h3>
       <p>Game puzzle menyusun blok bergaya Tetris dengan estetika pixel-art.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Node.js</code></p>
       <a href="https://github.com/AlFajarSS/Ripta-Blok">Source Code</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://opengraph.githubassets.com/1/AlFajarSS/stixy-parkour-2d" width="100%" alt="Stixy Parkour 2D" />
       <h3>Stixy Parkour 2D</h3>
       <p>Game endless runner offline dengan 6 skill aktif dan kustomisasi karakter.</p>
       <p><code>JavaScript</code></p>
@@ -59,14 +57,12 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://opengraph.githubassets.com/1/AlFajarSS/aqvert-converter" width="100%" alt="AQVert Converter" />
       <h3>AQVert Converter</h3>
       <p>Konverter file open-source dengan dark mode, dukungan ID/EN, dan pembersihan file otomatis.</p>
       <p><code>React</code> <code>Python</code> <code>FastAPI</code></p>
       <a href="https://github.com/AlFajarSS/aqvert-converter">Source Code</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://opengraph.githubassets.com/1/AlFajarSS/aqpress-compress" width="100%" alt="AQPress Compress" />
       <h3>AQPress Compress</h3>
       <p>Kompres video, audio, gambar, PDF, dan dokumen langsung di browser tanpa server.</p>
       <p><code>JavaScript</code> <code>FFmpeg.wasm</code></p>
