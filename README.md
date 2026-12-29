@@ -1,45 +1,51 @@
 <div align="center">
 
-<img src="banner.gif" width="100%" alt="Animated eyes banner" />
+<img src="header.svg" width="100%" alt="AlFajarSS: Web Dev, Indie Game Dev, Visual Design" />
 
-# Al Fajar Siddiq Santoso
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&color=E94560&center=true&vCenter=true&width=600&lines=Code+with+logic%2C+design+with+soul." alt="Code with logic, design with soul." />
 
-**Web & Indie Game Dev • Visual Designer**
+</div>
 
-Informatics Engineering at Universitas Mikroskil · Medan, Indonesia<br/>
-Design: **@aqf.design** · Writing: **AQSARA**
+## 🧑‍💻 Character Profile
 
-*Code with logic, design with soul.*
+| | |
+|---|---|
+| 🎓 **Class** | S1 Teknik Informatika, Universitas Mikroskil |
+| 📍 **Base** | Medan, Indonesia |
+| 🎨 **Design** | @aqf.design |
+| ✍️ **Writing** | AQSARA |
 
-<br/>
+## ⚡ Inventory
 
-### Tools I use
+<div align="center">
 
-<img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /><br/>
-<img src="https://img.shields.io/badge/Dart-000000?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-<img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-000000?style=flat-square&logo=vscodium&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Bash-000000?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" alt="html,css,js,react,vite" />
 
-<br/>
+**Backend & Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,dart,flutter&theme=dark" alt="py,fastapi,nodejs,dart,flutter" />
 
-### Activity
+**Design & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,vercel,bash&theme=dark" alt="figma,git,github,vscode,vercel,bash" />
 
-<img src="https://streak-stats.demolab.com?user=AlFajarSS&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
+</div>
 
-<br/><br/>
+## 📊 Stats
 
-<sub>Thanks for stopping by — <b>AlFajarSS</b></sub>
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&stroke=30363D&ring=E94560&fire=E94560&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=C9D1D9" alt="GitHub Streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlFajarSS&bg_color=090D16&color=E6EDF3&line=E94560&point=38BDF8&area=true&area_color=E94560&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="eyes-banner.gif" width="100%" alt="Animated eyes banner" />
+
+<sub>Thanks for stopping by • Let's build something cool! — <b>AlFajarSS</b></sub>
 
 </div>
