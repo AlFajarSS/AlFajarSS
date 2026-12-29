@@ -2,6 +2,10 @@
 <!--                    CLEAN HEADER (100% STABLE)                -->
 <!-- ============================================================ -->
 <div align="center">
+  <img src="banner.svg" width="100%" alt="AlFajarSS GitHub Banner" />
+</div>
+
+<div align="center">
 
 # ⚡ Al Fajar Siddiq Santoso (`AlFajarSS`)
 
