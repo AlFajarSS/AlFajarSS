@@ -71,49 +71,113 @@
 <div align="center">
   <h2>⚡ TECH ARSENAL</h2>
 
-  <!-- Baris 1: Languages, Frameworks & Runtime -->
-  <p>
-    <!-- HTML5 -->
-    <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" title="HTML5" />
-    <!-- CSS3 -->
-    <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" title="CSS3" />
-    <!-- JavaScript -->
-    <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript" />
-    <!-- Python -->
-    <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" title="Python" />
-    <!-- Dart -->
-    <img src="https://skillicons.dev/icons?i=dart&theme=dark" alt="Dart" title="Dart" />
-    <!-- React -->
-    <img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" title="React" />
-    <!-- Vite -->
-    <img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" title="Vite" />
-    <!-- FastAPI -->
-    <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" title="FastAPI" />
-    <!-- Flutter -->
-    <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" title="Flutter" />
-    <!-- Node.js -->
-    <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" title="Node.js" />
-  </p>
+  <h4>Languages, Frameworks &amp; Runtime</h4>
+  <table>
+    <tr>
+      <!-- HTML5 -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML5" />
+        <br/><sub><b>HTML5</b></sub>
+      </td>
+      <!-- CSS3 -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS3" />
+        <br/><sub><b>CSS3</b></sub>
+      </td>
+      <!-- JavaScript -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" />
+        <br/><sub><b>JavaScript</b></sub>
+      </td>
+      <!-- Python -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=python&theme=dark" width="44" height="44" alt="Python" />
+        <br/><sub><b>Python</b></sub>
+      </td>
+      <!-- Dart -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=dart&theme=dark" width="44" height="44" alt="Dart" />
+        <br/><sub><b>Dart</b></sub>
+      </td>
+    </tr>
+    <tr>
+      <!-- React -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" />
+        <br/><sub><b>React</b></sub>
+      </td>
+      <!-- Vite -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt="Vite" />
+        <br/><sub><b>Vite</b></sub>
+      </td>
+      <!-- FastAPI -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="44" height="44" alt="FastAPI" />
+        <br/><sub><b>FastAPI</b></sub>
+      </td>
+      <!-- Flutter -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="44" height="44" alt="Flutter" />
+        <br/><sub><b>Flutter</b></sub>
+      </td>
+      <!-- Node.js -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" />
+        <br/><sub><b>Node.js</b></sub>
+      </td>
+    </tr>
+  </table>
 
-  <!-- Baris 2: Design, Tools & Environment -->
-  <p>
-    <!-- Figma -->
-    <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" title="Figma" />
-    <!-- Git -->
-    <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" />
-    <!-- GitHub -->
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" />
-    <!-- VS Code -->
-    <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" title="VS Code" />
-    <!-- Vercel -->
-    <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" title="Vercel" />
-    <!-- Linux -->
-    <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux" />
-    <!-- Ubuntu -->
-    <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" alt="Ubuntu" title="Ubuntu" />
-    <!-- Bash / Terminal -->
-    <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" title="Bash / Terminal" />
-  </p>
+  <br/>
+
+  <h4>Design, Tools &amp; Environment</h4>
+  <table>
+    <tr>
+      <!-- Figma -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="44" height="44" alt="Figma" />
+        <br/><sub><b>Figma</b></sub>
+      </td>
+      <!-- Git -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" />
+        <br/><sub><b>Git</b></sub>
+      </td>
+      <!-- GitHub -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub" />
+        <br/><sub><b>GitHub</b></sub>
+      </td>
+      <!-- VS Code -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" height="44" alt="VS Code" />
+        <br/><sub><b>VS Code</b></sub>
+      </td>
+    </tr>
+    <tr>
+      <!-- Vercel -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="44" height="44" alt="Vercel" />
+        <br/><sub><b>Vercel</b></sub>
+      </td>
+      <!-- Linux -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" />
+        <br/><sub><b>Linux</b></sub>
+      </td>
+      <!-- Ubuntu -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="44" height="44" alt="Ubuntu" />
+        <br/><sub><b>Ubuntu</b></sub>
+      </td>
+      <!-- Bash / Terminal -->
+      <td align="center" width="84">
+        <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="44" height="44" alt="Bash" />
+        <br/><sub><b>Bash</b></sub>
+      </td>
+    </tr>
+  </table>
 </div>
 ---
 
