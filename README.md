@@ -1,70 +1,82 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:1E3A8A,100:06B6D4&height=230&text=Al%20Fajar%20Siddiq&fontSize=54&fontColor=38BDF8&animation=twinkling&desc=Web%20Developer%20%E2%80%A2%20Indie%20Game%20Dev%20%E2%80%A2%20Designer&descSize=18&descAlignY=72" width="100%" alt="Al Fajar Siddiq" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=110&text=%3E_%20AlFajarSS&fontColor=00FF41&fontSize=48&animation=blinking" width="100%" alt="AlFajarSS" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Halo!+Selamat+datang+di+profilku+%F0%9F%91%8B;Membuat+web+app+%26+game+2D%2F2.5D;Mendesain+UI%2FUX+tanpa+template;Code+with+logic%2C+design+with+soul." alt="Typing" />
-
-<br />
-
-<a href="https://instagram.com/aqf.design"><img src="https://img.shields.io/badge/Instagram-0F172A?style=flat-square&logo=instagram&logoColor=22D3EE" alt="Instagram" /></a>
-<a href="https://linkedin.com/in/USERNAME_KAMU"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square" alt="LinkedIn" /></a>
-<a href="mailto:EMAIL_KAMU@example.com"><img src="https://img.shields.io/badge/Email-0F172A?style=flat-square&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=AlFajarSS&label=Views&color=0891B2&style=flat-square" alt="Views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=00FF41&background=000000&center=true&vCenter=true&width=700&height=45&lines=%24+whoami;%3E+Al+Fajar+Siddiq+Santoso;%24+cat+skills.txt;%3E+web+dev+%7C+game+dev+%7C+designer;%24+echo+%22Code+with+logic%2C+design+with+soul%22" alt="Terminal typing" />
 
 </div>
 
-<br />
+```text
+███████╗ █████╗      ██╗ █████╗ ██████╗ 
+██╔════╝██╔══██╗     ██║██╔══██╗██╔══██╗
+█████╗  ███████║     ██║███████║██████╔╝
+██╔══╝  ██╔══██║██   ██║██╔══██║██╔══██╗
+██║     ██║  ██║╚█████╔╝██║  ██║██║  ██║
+╚═╝     ╚═╝  ╚═╝ ╚════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
+[  OK  ] Loading profile... done
+```
 
-<table>
-<tr>
-<td width="58%" valign="top">
+### `fajar@mikroskil:~$ neofetch`
 
-### 👋 Tentang Aku
+```yaml
+user     : Al Fajar Siddiq Santoso
+role     : Mahasiswa S1 Teknik Informatika
+campus   : Universitas Mikroskil
+location : Medan, Indonesia
+alias    : { design: "@aqf.design", writing: "AQSARA" }
+learning : [ Distributed Systems, Podman, OpenShift, CNN ]
+hobbies  : [ Mountain Hiking, Game Prototyping, Creative Writing ]
+```
 
-Mahasiswa **S1 Teknik Informatika** di **Universitas Mikroskil**, Medan 🇮🇩
-
-- 🎮 Membuat game web 2D / 2.5D yang bisa dimainkan offline
-- 🧩 Membangun web utility dengan **React + FastAPI**
-- 🎨 Mendesain sebagai **@aqf.design**
-- ✍️ Menulis sebagai **AQSARA**
-- ⛰️ Suka mendaki gunung dan membuat prototipe game
-
-</td>
-<td width="42%" valign="top">
-
-### 🔭 Sedang Dipelajari
-
-- Distributed Systems
-- Podman & OpenShift
-- Machine Learning (CNN untuk klasifikasi gambar)
-
-</td>
-</tr>
-</table>
-
-### 🛠️ Senjata Andalan
+### `fajar@mikroskil:~$ ls ./skills`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,python,fastapi,figma,git,github,vscode&perline=10" alt="Tech Stack" />
+
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
+![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=00FF41)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00FF41)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00FF41)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=00FF41)
+![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=00FF41)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
+![Podman](https://img.shields.io/badge/Podman-000000?style=for-the-badge&logo=podman&logoColor=00FF41)
+![OpenShift](https://img.shields.io/badge/OpenShift-000000?style=for-the-badge&logo=redhatopenshift&logoColor=00FF41)
+
 </div>
 
-<br />
+### `fajar@mikroskil:~$ tree ./projects`
 
-### 🚀 Yang Aku Kerjakan
+```text
+projects/
+├── 🕹️  web-games/        # Game 2D / 2.5D offline (HTML5 Canvas)
+├── 🧰  web-utilities/    # Full-stack (React + FastAPI)
+├── 🎨  ui-ux-design/     # Desain orisinal (Figma, Canva)
+└── ✍️  aqsara-writing/   # Tulisan kreatif
+```
 
-| | Bidang | Teknologi |
-|:-:|---|---|
-| 🕹️ | **Offline Web Games** | `HTML5 Canvas` `JavaScript` |
-| 🧰 | **Full-stack Web Utilities** | `React` `Python` `FastAPI` |
-| 🎨 | **UI/UX & Graphic Design** | `Figma` `Canva` |
+> [`cd ./repositories`](https://github.com/AlFajarSS?tab=repositories)
 
-<div align="right"><a href="https://github.com/AlFajarSS?tab=repositories">Lihat semua repository →</a></div>
-
-### 📊 Aktivitas GitHub
+### `fajar@mikroskil:~$ git log --stat`
 
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlFajarSS&theme=github_dark" width="100%" alt="Profile details" />
-<img src="https://streak-stats.demolab.com?user=AlFajarSS&theme=github-dark-blue&hide_border=true" alt="Streak" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlFajarSS&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true" width="100%" alt="Activity graph" />
+<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=00FF41&hide_border=true" alt="Streak" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=110&section=footer" width="100%" alt="Footer" />
+### `fajar@mikroskil:~$ ./connect.sh`
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00FF41)](https://instagram.com/aqf.design)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge)](https://linkedin.com/in/USERNAME_KAMU)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:EMAIL_KAMU@example.com)
+
+![Visitors](https://komarev.com/ghpvc/?username=AlFajarSS&label=VISITORS&color=00AA2B&style=for-the-badge)
+
+</div>
+
+```text
+fajar@mikroskil:~$ exit
+logout. Terima kasih sudah mampir! █
+```
