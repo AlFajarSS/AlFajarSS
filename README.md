@@ -38,9 +38,6 @@
 
 <div align="center">
 
-<p>
-   
-</p>
 ---
 
 ## 📚 Languages & Tools
