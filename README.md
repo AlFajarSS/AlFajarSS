@@ -45,8 +45,6 @@
 
 <img src="https://skillicons.dev/icons?i=bootstrap,html,css,vscode,github,git,figma,bash,py,js,java,powershell&perline=13" alt="skills" />
 
----
-
 ## 💻 Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
