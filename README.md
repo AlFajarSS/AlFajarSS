@@ -4,7 +4,7 @@
 
 <img width="100%" src="assets/banner.svg" alt="AQIRA banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=700&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&height=60&lines=Halo,+selamat+datang+di+profil+GitHub+saya!+👋;Hello,+welcome+to+my+GitHub+profile!+🚀;你好，欢迎来到我的+GitHub+主页！✨;こんにちは、私の+GitHub+プロフィールへようこそ！🌸" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=60&lines=Halo%2C+selamat+datang+di+profil+GitHub+saya%21+%F0%9F%91%8B;Hello%2C+welcome+to+my+GitHub+profile%21+%F0%9F%9A%80;%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84+GitHub+%E4%B8%BB%E9%A1%B5%EF%BC%81%E2%9C%A8;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81%E7%A7%81%E3%81%AE+GitHub+%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%EF%BC%81%F0%9F%8C%B8" alt="typing" />
 
 ---
 
