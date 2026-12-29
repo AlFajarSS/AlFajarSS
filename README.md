@@ -1,39 +1,34 @@
-![AlFajarSS GitHub Banner](banner.gif)
+<div align="center">
 
-# Hi, I'm Al Fajar Siddiq Santoso 👋
+<img src="banner.gif" width="100%" alt="Animated eyes header" />
 
-**Informatics Engineering Student • Web & Indie Game Dev • Visual Designer**
+<!-- Ganti LINK_..., lalu hapus baris pembuka dan penutup komentar ini
+<p>
+<a href="LINK_PORTOFOLIO"><img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="LINK_REPOSITORY"><img src="https://img.shields.io/badge/Repository-090D16?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+<a href="LINK_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-090D16?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+-->
 
-> Code with logic, design with soul.
+## Tentang Saya
 
-## About Me
+Halo! Saya <b>Al Fajar Siddiq Santoso</b>, mahasiswa S1 Teknik Informatika di Universitas Mikroskil, Medan.<br/>
+Saya mengerjakan web, indie game, dan desain visual.
 
-- 🎓 S1 Teknik Informatika at Universitas Mikroskil
-- 📍 Based in Medan, Indonesia
-- 💻 Web and indie game development
-- 🎨 Design: **@aqf.design**
-- ✍️ Writing: **AQSARA**
+## Tools
 
-## Tech Stack
+<img src="https://skillicons.dev/icons?i=react,vite,nodejs,fastapi,flutter,figma,git,github,vscode,vercel,bash&perline=15" height="44" alt="React, Vite, Node.js, FastAPI, Flutter, Figma, Git, GitHub, VS Code, Vercel, Bash" />
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+## Bahasa Pemrograman
 
-### Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,py,dart&perline=15" height="44" alt="HTML, CSS, JavaScript, Python, Dart" />
 
-### Mobile
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+## Statistik GitHub
 
-### Design & Tools
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlFajarSS&theme=github_dark" width="100%" alt="Profile details" />
 
-## GitHub Stats
+<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&border=1F2937&ring=E94560&fire=E94560&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=C9D1D9" alt="GitHub Streak" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=AlFajarSS&theme=dark&hide_border=true)
+<img src="wave.svg" width="100%" alt="Thanks for stopping by! Code with logic, design with soul." />
 
----
-
-![Animated eyes](eyes-banner.gif)
-
-<p align="center">Thanks for stopping by. Let's build something cool!</p>
+</div>
