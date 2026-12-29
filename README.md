@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.jpg" width="100%" alt="AlFajarSS GitHub Banner" />
+<img src="banner.gif" width="100%" alt="AlFajarSS GitHub Banner" />
 
 **Informatics Engineering Student • Web & Indie Game Dev • Visual Designer**
 
