@@ -1,99 +1,50 @@
-<!-- Header Banner / Animasi Teks -->
+<!-- ============================================================ -->
+<!--                    HEADER WAVE ANIMATION                     -->
+<!-- ============================================================ -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Al+Fajar+%F0%9F%91%8B;Informatics+Engineering+Student;Web+%26+Indie+Game+Developer;Graphic+Designer+%26+Creative+Writer" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,45:0F3460,100:E94560&height=210&section=header&text=AL%20FAJAR%20SS&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Informatics%20Engineering%20%E2%80%A2%20Web%20%26%20Indie%20Game%20Dev%20%E2%80%A2%20Graphic%20Designer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
+<!-- Typing Subtitle -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+fast%2C+offline-ready+web+apps+%26+2D%2F2.5D+games+%E2%9A%A1;Crafting+custom+UI%2FUX+with+Figma+%26+Canva+%F0%9F%8E%A8;Writing+stories+as+AQSARA+%E2%9C%8D%EF%B8%8F;Code+with+logic%2C+design+with+soul." alt="Typing SVG" />
+</div>
+
+<!-- Top Quick Navigation & Profile Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile%20Views&color=0e75b6&style=flat-square" alt="AlFajarSS Profile Views" />
+  <a href="#-about-me"><b>About</b></a> •
+  <a href="#-tech-stack"><b>Tech Stack</b></a> •
+  <a href="#-featured-projects"><b>Projects</b></a> •
+  <a href="#-github-analytics"><b>Stats</b></a> •
+  <a href="#-connect-with-me"><b>Connect</b></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AlFajarSS&label=VIEWS&color=E94560&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/AlFajarSS?tab=followers">
-    <img src="https://img.shields.io/github/followers/AlFajarSS?label=Followers&style=flat-square&color=1f2937" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/AlFajarSS?label=FOLLOWERS&style=for-the-badge&color=0F3460" alt="GitHub Followers" />
   </a>
+  <img src="https://img.shields.io/badge/LOCATION-MEDAN%2C%20ID-090D16?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
 </p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ---
 
-### 🧑‍💻 Tentang Saya (About Me)
+## 🧑‍💻 About Me
 
-Halo! Saya **Al Fajar** (`AlFajarSS`), mahasiswa **S1 Teknik Informatika** dari **Medan, Indonesia**. Saya senang membangun aplikasi web yang cepat, game indie 2D/2.5D yang bisa dimainkan secara *offline*, serta merancang antarmuka dengan sentuhan visual yang unik dan *non-template*.
-
-- 🔭 **Saat ini sedang mengembangkan:** Proyek web utility (**AQvert**), game 2D HTML5 Canvas, dan eksplorasi *machine learning* untuk skripsi.
-- 🎨 **Sisi Kreatif:** Aktif mendesain di **Figma & Canva** (`@aqf.design`) dan menulis fiksi dengan nama pena **AQSARA**.
-- 🌱 **Sedang fokus mendalami:** Distributed Systems, Containerization (Podman/OpenShift), serta optimasi performa web & game engine ringan.
-- 💬 **Mari ngobrol tentang:** HTML/CSS/JS, Python, Game Dev, Desain Grafis, atau Naik Gunung!
-
----
-
-### 🛠️ Bahasa Pemrograman & Tech Stack
-
-<p align="left">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-</p>
-
-<p align="left">
-  <!-- Frameworks & Tools -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</p>
-
-<p align="left">
-  <!-- Design & Dev Tools -->
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman" />
-</p>
-
----
-
-### 🚀 Proyek Unggulan (Featured Projects)
-
-| Proyek | Deskripsi | Tech Stack |
-| :--- | :--- | :--- |
-| **[SKY STRIKE: Wing Zero](https://github.com/AlFajarSS)** | Game arcade *jet-shooter* 2D offline dengan 100 level campaign, 100 boss, dan Endless mode. | `HTML5 Canvas` `CSS3` `Vanilla JS` |
-| **[Stixy Parkour 2D](https://stixy-parkour-2d.vercel.app)** | Game *endless runner* offline ringan dengan sistem skill aktif, outfit, dan berbagai rintangan. | `HTML5 Canvas` `JavaScript` `Vercel` |
-| **[AQvert](https://github.com/AlFajarSS)** | Aplikasi web *open-source* untuk konversi dan kompresi berbagai format file dengan cepat. | `React (Vite)` `Python (FastAPI)` |
-| **[Out Of Level](https://github.com/AlFajarSS)** | Game web horor 2D bertema gedung 20 lantai dengan mekanik seleksi anomali di elevator. | `HTML5` `CSS3` `JavaScript` |
-
----
-
-### 📊 Statistik GitHub
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=AlFajarSS&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="AlFajarSS GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlFajarSS&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=AlFajarSS&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-### 🌐 Terhubung dengan Saya (Connect with Me)
-
-<p align="left">
-  <a href="https://website-portofolio-designgrafis-aqf-design.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://instagram.com/aqf.design" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@aqf.design-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://github.com/AlFajarSS" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-AlFajarSS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<br/>
-<p align="center">
-  <i>"Code with logic, design with soul."</i> — <b>AlFajarSS</b>
-</p>
+```yaml
+name: Al Fajar Siddiq Santoso (AlFajarSS)
+role: S1 Teknik Informatika Student @ Universitas Mikroskil
+location: Medan, Indonesia 🇮🇩
+creative_alias:
+  design: "@aqf.design"
+  writing: "AQSARA"
+focus:
+  - Offline-ready 2D / 2.5D Web Games (HTML5 Canvas)
+  - Full-stack Web Utilities (React + Python FastAPI)
+  - Custom, Non-Template UI/UX & Graphic Design
+currently_exploring:
+  - Distributed Systems, Podman & OpenShift
+  - Machine Learning (CNN for Image Classification)
+hobbies: ["Mountain Hiking", "Game Prototyping", "Creative Writing"]
