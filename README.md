@@ -16,7 +16,6 @@
 ## 💫 About Me
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile+Views&color=blueviolet&style=flat)
-
 <img align="right" width="320" src="assets/coder.svg" alt="coder" />
 
 Halo, saya mahasiswa **Teknik Informatika** di **Universitas Mikroskil, Medan**.
