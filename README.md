@@ -38,6 +38,8 @@ Di luar ngoding, saya aktif berkarya di dunia desain grafis melalui **[@aqf.desi
 
 </div> -->
 
+---
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&pause=100000&color=00F0FF&center=true&vCenter=true&width=600&lines=FEATURED+PROJECTS" alt="Featured Projects" />
 </p>
