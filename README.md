@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="assets/banner.gif" alt="AQIRA banner" />
+<img width="100%" src="assets/bannerr.gif" alt="AQIRA banner" />
 
 <br>
 <br>
