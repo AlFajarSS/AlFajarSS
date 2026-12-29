@@ -43,47 +43,51 @@ const developer = {
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">✈️ SKY STRIKE: Wing Zero</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/v2_Released-3FB950?style=flat-square" alt="v2 Released" />
-        <img src="https://img.shields.io/badge/Offline_2D-0F3460?style=flat-square" alt="Offline 2D" />
-      </p>
-      <p align="center">Arcade <i>jet-shooter</i> 2D di browser dengan <b>100 level campaign</b>, 100 boss, 10 pesawat tempur, dan Endless mode.</p>
-      <p align="center"><code>HTML5 Canvas</code> <code>CSS3</code> <code>Vanilla JS</code></p>
-      <p align="center"><a href="https://github.com/AlFajarSS"><b>Explore Repo ↗</b></a></p>
+    <td width="30%" align="center">
+      <h1>✈️</h1>
+      <b>SKY STRIKE: Wing Zero</b><br/><br/>
+      <img src="https://img.shields.io/badge/v2_Released-3FB950?style=flat-square" alt="v2 Released" /> <img src="https://img.shields.io/badge/Offline_2D-0F3460?style=flat-square" alt="Offline 2D" />
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🏃 Stixy Parkour 2D</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel" alt="Live" />
-        <img src="https://img.shields.io/badge/Endless_Runner-E94560?style=flat-square" alt="Endless Runner" />
-      </p>
-      <p align="center">Game <i>endless runner</i> offline ringan dengan <b>6 skill aktif</b>, 7 outfit, dan 14 tipe rintangan dinamis.</p>
-      <p align="center"><code>HTML5 Canvas</code> <code>JavaScript</code> <code>Vercel</code></p>
-      <p align="center"><a href="https://stixy-parkour-2d.vercel.app"><b>Play Live ↗</b></a></p>
+    <td width="70%">
+      <p>Arcade <i>jet-shooter</i> 2D di browser.<br/><b>100</b> level campaign • <b>100</b> boss • <b>10</b> pesawat tempur • Endless mode</p>
+      <p><kbd>HTML5 Canvas</kbd> <kbd>CSS3</kbd> <kbd>Vanilla JS</kbd></p>
+      <p><a href="https://github.com/AlFajarSS"><b>Explore Repo ↗</b></a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔄 AQvert</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Open_Source-38BDF8?style=flat-square" alt="Open Source" />
-        <img src="https://img.shields.io/badge/Active-0F3460?style=flat-square" alt="Active" />
-      </p>
-      <p align="center">Web app <b>konverter &amp; kompresor file</b> dengan pembersihan file sementara otomatis.</p>
-      <p align="center"><code>React (Vite)</code> <code>Python (FastAPI)</code></p>
-      <p align="center"><a href="https://github.com/AlFajarSS"><b>Explore Repo ↗</b></a></p>
+    <td width="30%" align="center">
+      <h1>🏃</h1>
+      <b>Stixy Parkour 2D</b><br/><br/>
+      <img src="https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel" alt="Live" /> <img src="https://img.shields.io/badge/Endless_Runner-E94560?style=flat-square" alt="Endless Runner" />
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🛗 Out Of Level</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/In_Dev-E94560?style=flat-square" alt="In Dev" />
-        <img src="https://img.shields.io/badge/Horror_2D-090D16?style=flat-square" alt="Horror 2D" />
-      </p>
-      <p align="center">Game web horor 2D di gedung 20 lantai. <b>Seleksi manusia vs anomali</b> sebelum mengizinkan mereka masuk elevator.</p>
-      <p align="center"><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code></p>
-      <p align="center"><i>Preview segera hadir</i></p>
+    <td width="70%">
+      <p>Game <i>endless runner</i> offline yang ringan.<br/><b>6</b> skill aktif • <b>7</b> outfit • <b>14</b> tipe rintangan dinamis</p>
+      <p><kbd>HTML5 Canvas</kbd> <kbd>JavaScript</kbd> <kbd>Vercel</kbd></p>
+      <p><a href="https://stixy-parkour-2d.vercel.app"><b>Play Live ↗</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="30%" align="center">
+      <h1>🔄</h1>
+      <b>AQvert</b><br/><br/>
+      <img src="https://img.shields.io/badge/Open_Source-38BDF8?style=flat-square" alt="Open Source" /> <img src="https://img.shields.io/badge/Active-0F3460?style=flat-square" alt="Active" />
+    </td>
+    <td width="70%">
+      <p>Web app konverter &amp; kompresor file dengan pembersihan file sementara otomatis.</p>
+      <p><kbd>React (Vite)</kbd> <kbd>Python (FastAPI)</kbd></p>
+      <p><a href="https://github.com/AlFajarSS"><b>Explore Repo ↗</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="30%" align="center">
+      <h1>🛗</h1>
+      <b>Out Of Level</b><br/><br/>
+      <img src="https://img.shields.io/badge/In_Dev-E94560?style=flat-square" alt="In Dev" /> <img src="https://img.shields.io/badge/Horror_2D-090D16?style=flat-square" alt="Horror 2D" />
+    </td>
+    <td width="70%">
+      <p>Game web horor 2D di gedung 20 lantai. Seleksi manusia vs anomali sebelum mengizinkan mereka masuk elevator.</p>
+      <p><kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>JavaScript</kbd></p>
+      <p><i>Preview segera hadir</i></p>
     </td>
   </tr>
 </table>
@@ -93,15 +97,33 @@ const developer = {
 ## ⚡ Tech Arsenal
 
 <div align="center">
-
-**Languages, Frameworks & Runtime**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,dart,react,vite,fastapi,flutter,nodejs&theme=dark&perline=5" alt="HTML5, CSS3, JavaScript, Python, Dart, React, Vite, FastAPI, Flutter, Node.js" />
-
-**Design, Tools & Environment**
-
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,vercel,bash&theme=dark" alt="Figma, Git, GitHub, VS Code, Vercel, Bash" />
-
+<table>
+  <tr>
+    <td><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" height="40" alt="HTML5, CSS3, JavaScript, React, Vite" /></td>
+    <td><sub>HTML5, CSS3, JavaScript, React, Vite</sub></td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,fastapi,nodejs&theme=dark" height="40" alt="Python, FastAPI, Node.js" /></td>
+    <td><sub>Python, FastAPI, Node.js</sub></td>
+  </tr>
+  <tr>
+    <td><b>📱 Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=dart,flutter&theme=dark" height="40" alt="Dart, Flutter" /></td>
+    <td><sub>Dart, Flutter</sub></td>
+  </tr>
+  <tr>
+    <td><b>✏️ Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma&theme=dark" height="40" alt="Figma" /></td>
+    <td><sub>Figma</sub></td>
+  </tr>
+  <tr>
+    <td><b>🧰 Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,bash&theme=dark" height="40" alt="Git, GitHub, VS Code, Vercel, Bash" /></td>
+    <td><sub>Git, GitHub, VS Code, Vercel, Bash</sub></td>
+  </tr>
+</table>
 </div>
 
 ---
