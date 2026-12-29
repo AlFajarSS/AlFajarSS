@@ -45,16 +45,6 @@
 
 <img src="https://skillicons.dev/icons?i=bootstrap,html,css,vscode,github,git,notion,figma,pycharm,c,bash,arch,ubuntu,py,js,mysql,dotnet,cpp,cs,vim,java,debian,neovim,atom,powershell&perline=13" alt="skills" />
 
----
-
-## ⚡📊 GitHub Stats
-
-<img height="170" src="profile/stats.svg" alt="stats" />
-<img height="170" src="https://streak-stats.demolab.com?user=AlFajarSS&theme=tokyonight" alt="streak" />
-
-<img src="profile/top-langs.svg" alt="top languages" />
-
----
 
 ## 🐍 Contribution Snake
 
@@ -94,19 +84,15 @@
 
 ---
 
-## ⭐ Top Contributed Repo
-
-<img src="https://github-contribution-card.vercel.app/api?username=AlFajarSS&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="top contributed" />
-
 ## ✍️ Random Dev Quote
 
 <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight" alt="quote" />
 
 ---
 
-## Support Me 💰
+<!-- ## Support Me 💰
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/BMC_KAMU)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/BMC_KAMU) -->
 
 <img width="100%" src="assets/footer.svg" alt="footer banner" />
 
