@@ -1,22 +1,20 @@
-<!--
-  CARA PAKAI: gunakan Find & Replace
-  USERNAME    -> username GitHub kamu
-  NAMA_KAMU   -> nama kamu (di dalam URL, ganti spasi dengan +)
-  EMAIL_KAMU, LINKEDIN_KAMU, PINTEREST_KAMU, BMC_KAMU -> akun kamu
--->
+<!-- Ganti EMAIL_KAMU, LINKEDIN_KAMU, PINTEREST_KAMU, BMC_KAMU (atau hapus yang tidak dipakai) -->
 
 <div align="center">
 
-<img width="100%" src="" alt="banner" />
+<img width="100%" src="assets/banner.svg" alt="AQIRA banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Righteous&size=32&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AQIRA+here+%F0%9F%94%A5;Welcome+to+my+profile!" alt="typing" />
+
 ---
 
-## Halo 🙏 I'm AQIRA 
+## Halo 🙏 I'm AQIRA
 
 </div>
 
 ## 💫 About Me
 
-![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&label=Profile+Views&color=blueviolet&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile+Views&color=blueviolet&style=flat)
 
 <!-- Opsional: simpan GIF di folder assets, lalu hapus tanda komentar di bawah
 <img align="right" width="300" src="assets/coding.gif" alt="coding" />
@@ -51,10 +49,20 @@
 
 ## ⚡📊 GitHub Stats
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true" alt="stats" />
-<img height="170" src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight" alt="streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AlFajarSS&show_icons=true&theme=tokyonight&include_all_commits=true" alt="stats" />
+<img height="170" src="https://streak-stats.demolab.com?user=AlFajarSS&theme=tokyonight" alt="streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight" alt="top languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlFajarSS&layout=compact&theme=tokyonight" alt="top languages" />
+
+---
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/AlFajarSS/AlFajarSS/output/github-snake.svg" />
+</picture>
 
 ---
 
@@ -100,6 +108,6 @@
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/BMC_KAMU)
 
-<img width="100%" src="" alt="footer" />
+<img width="100%" src="assets/footer.svg" alt="footer banner" />
 
 </div>
