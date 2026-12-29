@@ -49,6 +49,7 @@ const developer = {
   motto: "Code with logic, design with soul."
 };
 
+```
 ---
 
 <!-- ============================================================ -->
