@@ -1,26 +1,29 @@
-name: Generate snake
+
+name: Generate Snake Animation
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: write
 
 jobs:
-  snake:
+  generate:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - name: Generate Snake
+        uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: AlFajarSS
           outputs: |
-            dist/snake.svg?color_snake=#e11d48&color_dots=#ebedf0,#bfdbfe,#60a5fa,#2563eb,#1e3a8a
-            dist/snake-dark.svg?color_snake=#f43f5e&color_dots=#161b22,#1e3a8a,#1d4ed8,#3b82f6,#93c5fd
-      - uses: crazy-max/ghaction-github-pages@v4
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Deploy Snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
