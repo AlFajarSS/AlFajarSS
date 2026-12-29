@@ -43,7 +43,7 @@
 
 ## 📚 Languages & Tools
 
-<img src="https://skillicons.dev/icons?i=bootstrap,html,css,vscode,github,git,notion,figma,pycharm,c,bash,arch,ubuntu,py,js,mysql,dotnet,cpp,cs,vim,java,debian,neovim,atom,powershell&perline=13" alt="skills" />
+<img src="https://skillicons.dev/icons?i=bootstrap,html,css,vscode,github,git,figma,bash,py,js,java,powershell&perline=13" alt="skills" />
 
 ---
 
