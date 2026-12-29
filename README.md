@@ -1,33 +1,57 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Al Fajar Siddiq Santoso: Web Developer, Indie Game Dev, Visual Designer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Al%20Fajar%20Siddiq%20Santoso&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AlFajarSS%20%7C%20AQIRA&descAlignY=58" width="100%" alt="Header Al Fajar Siddiq Santoso" />
 
-<!-- Ganti LINK_..., lalu hapus baris pembuka dan penutup komentar ini
-<p>
-<a href="LINK_PORTOFOLIO"><img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="LINK_REPOSITORY"><img src="https://img.shields.io/badge/Repository-090D16?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
-<a href="LINK_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-090D16?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
--->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=Web+Developer;Indie+Game+Developer;Visual+Designer;Mahasiswa+Teknik+Informatika" alt="Typing animation" />
 
-## Tentang Saya
+</div>
 
-<img src="about.svg" width="100%" alt="Mahasiswa S1 Teknik Informatika, Universitas Mikroskil. Web, indie game, dan desain visual. Medan, Indonesia. @aqf.design, AQSARA." />
+## 👋 Halo!
 
-## Tools
+Saya **Al Fajar**, mahasiswa S1 Teknik Informatika di **Universitas Mikroskil**, Medan 🇮🇩. Saya senang membuat hal yang berfungsi dengan baik dan enak dilihat.
 
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,fastapi,flutter,figma,git,github,vscode,vercel,bash&perline=15" height="48" alt="React, Vite, Node.js, FastAPI, Flutter, Figma, Git, GitHub, VS Code, Vercel, Bash" />
+- 🌐 Membangun aplikasi web
+- 🎮 Mengembangkan game indie
+- 🎨 Desain visual sebagai **@aqf.design**
+- ✍️ Menulis dengan nama **AQSARA**
 
-## Bahasa Pemrograman
+## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,py,dart&perline=15" height="48" alt="HTML, CSS, JavaScript, Python, Dart" />
+<div align="center">
 
-## Statistik GitHub
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,python,fastapi,git,github" alt="HTML, CSS, JavaScript, React, Vite, Python, FastAPI, Git, GitHub" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlFajarSS&bg_color=090D16&color=E6EDF3&line=E94560&point=38BDF8&area=true&area_color=E94560&hide_border=true" width="100%" alt="Activity graph" />
+</div>
 
-<img src="https://streak-stats.demolab.com?user=AlFajarSS&background=090D16&hide_border=true&ring=E94560&fire=E94560&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=C9D1D9" width="100%" alt="GitHub Streak" />
+## 🚀 Proyek Unggulan
 
-<img src="wave.svg" width="100%" alt="Thanks for stopping by! Code with logic, design with soul." />
+### [AQvert — File Converter](https://github.com/AlFajarSS/aqvert-converter)
+
+Website konversi file open source dengan antarmuka yang simpel.
+
+- ⚛️ Frontend React (Vite), backend Python (FastAPI, Pillow, FFmpeg)
+- 🌙 Dark mode
+- 🌏 Bahasa Indonesia dan Inggris
+- 🧹 Pembersihan file otomatis
+
+## 📊 Statistik GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AlFajarSS&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlFajarSS&theme=tokyo-night&hide_border=true" width="100%" alt="Grafik aktivitas GitHub" />
+
+</div>
+
+## 🤝 Mari Terhubung
+
+Terbuka untuk kolaborasi proyek web, game indie, dan desain.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-AlFajarSS-181717?style=for-the-badge&logo=github)](https://github.com/AlFajarSS)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
 
 </div>
