@@ -15,16 +15,25 @@
 
 ## 💫 About Me
 
-<!-- Opsional: simpan GIF di folder assets, lalu hapus tanda komentar di bawah
-<img align="right" width="300" src="assets/coding.gif" alt="coding" />
--->
+![Profile Views](https://komarev.com/ghpvc/?username=AlFajarSS&label=Profile+Views&color=blueviolet&style=flat)
 
-- 🌟 Memulai perjalanan software development dengan **ASP.NET MVC**
-- 🌙 Fokus di **Data Science & AI/ML**, sesekali ngoding front-end dan web design
-- 🌱 Sedang kuliah di jurusan **Computer Science**
-- 🔭 Berpengalaman dengan **.NET Framework** dan **Full Stack**
-- 💬 Tanya aku soal .NET, Full Stack Development, dan Python
-- ⚡ Tertarik pada AI, Machine Learning, Deep Learning, Data Science, dan Automation
+<img align="right" width="320" src="assets/coder.svg" alt="coder" />
+
+🌟 Memulai perjalanan di dunia **Software Development**
+
+🌙 Suka membuat **Front-end** dan **Web Design**
+
+🌱 Sedang belajar **TypeScript** dan **Python**
+
+🔭 Berpengalaman dengan **HTML, CSS, JavaScript, dan Java**
+
+💬 Tanya aku soal **Web Development**
+
+⚡ Tertarik pada **AI**, **Data Science**, dan **Automation**
+
+✨ Terus belajar, satu commit setiap hari
+
+<br clear="right" />
 
 <!-- <div align="right">
 
